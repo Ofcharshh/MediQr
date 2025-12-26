@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Role | MediQR</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f8f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 320px;
+            background: #ffffff;
+            padding: 30px 20px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 600;
+            color: #2aa6a1;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .role-btn {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #e0f2f1;
+            color: #2aa6a1;
+            font-weight: 500;
+        }
+
+        .role-btn:hover {
+            background: #2aa6a1;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">MediQR</div>
+        <div class="subtitle">Select your role</div>
+
+        <button class="role-btn" onclick="goDoctor()">
+            👨‍⚕️ Doctor
+        </button>
+
+        <button class="role-btn" onclick="goPatient()">
+            🧑 Patient
+        </button>
+
+        <button class="role-btn" onclick="goEmergency()">
+            🚑 Emergency Staff
+        </button>
+    </div>
+
+    <script>
+        function goDoctor() {
+            window.location.href = "doctor-login.html";
+        }
+
+        function goPatient() {
+            window.location.href = "patient-dashboard.html";
+        }
+
+        function goEmergency() {
+            window.location.href = "qr-scanner.html";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard | MediQR</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Poppins', sans-serif;
+            background:#f4f8f9;
+            display:flex;
+            justify-content:center;
+        }
+
+        .container{
+            width:360px;
+            background:#ffffff;
+            padding:20px;
+            margin-top:20px;
+            border-radius:16px;
+            box-shadow:0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo{
+            text-align:center;
+            font-size:24px;
+            font-weight:600;
+            color:#2aa6a1;
+            margin-bottom:20px;
+        }
+
+        .doctor-name{
+            font-size:16px;
+            font-weight:500;
+            text-align:center;
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        .menu{
+            list-style:none;
+            padding:0;
+        }
+
+        .menu li{
+            padding:14px;
+            border-bottom:1px solid #e0e0e0;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            font-size:15px;
+            cursor:pointer;
+        }
+
+        .menu li:hover{
+            background:#f0f9f9;
+        }
+
+        .icon{
+            font-size:16px;
+            color:#2aa6a1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">MediQR</div>
+        <div class="doctor-name">Dr. John Doe</div>
+
+        <ul class="menu">
+            <li onclick="go('view-patient.html')">
+                1. View Patient History <span class="icon">🕒</span>
+            </li>
+            <li onclick="go('add-patient-info.html')">
+                2. Add Patient Information <span class="icon">➕</span>
+            </li>
+            <li onclick="go('blood-reports.html')">
+                3. Blood Reports <span class="icon">📄</span>
+            </li>
+            <li onclick="go('major-diseases.html')">
+                4. Major Diseases <span class="icon">💉</span>
+            </li>
+            <li onclick="go('allergies.html')">
+                5. Allergies <span class="icon">⚠️</span>
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        function go(page){
+            window.location.href = page;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediQR</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f8f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 320px;
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 600;
+            color: #2aa6a1;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: #2aa6a1;
+            color: #fff;
+        }
+
+        .btn-secondary {
+            background: #e0f2f1;
+            color: #2aa6a1;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">MediQR</div>
+        <div class="tagline">Quick access to medical records</div>
+
+        <button class="btn btn-primary" onclick="scanQR()">
+            Scan QR Code
+        </button>
+
+        <button class="btn btn-secondary" onclick="manualAccess()">
+            Manual Access
+        </button>
+    </div>
+
+    <script>
+        function scanQR() {
+            // redirect to QR scanner page
+            window.location.href = "qr-scanner.html";
+        }
+
+        function manualAccess() {
+            // redirect to login or patient details page
+            window.location.href = "login.html";
+        }
+    </script>
+
+</body>
+</html>

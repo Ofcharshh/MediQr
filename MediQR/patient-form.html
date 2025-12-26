@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Details | MediQR</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Poppins', sans-serif;
+            background:#f4f8f9;
+            display:flex;
+            justify-content:center;
+        }
+
+        .container{
+            width:360px;
+            background:#ffffff;
+            padding:20px;
+            margin-top:20px;
+            border-radius:16px;
+            box-shadow:0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo{
+            text-align:center;
+            font-size:24px;
+            font-weight:600;
+            color:#2aa6a1;
+            margin-bottom:20px;
+        }
+
+        label{
+            font-size:14px;
+            font-weight:500;
+            margin-top:12px;
+            display:block;
+        }
+
+        input, select{
+            width:100%;
+            padding:10px;
+            margin-top:6px;
+            border-radius:10px;
+            border:1px solid #cfd8dc;
+            background:#eef6f6;
+            font-size:14px;
+        }
+
+        input[type="file"]{
+            background:none;
+            border:none;
+            padding-left:0;
+        }
+
+        .btn{
+            margin-top:25px;
+            float:right;
+            background:#2aa6a1;
+            color:#ffffff;
+            border:none;
+            padding:10px 24px;
+            border-radius:10px;
+            font-size:14px;
+            cursor:pointer;
+        }
+
+        .btn:hover{
+            opacity:0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">MediQR</div>
+
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter name">
+
+            <label>Age</label>
+            <input type="number" placeholder="Enter age">
+
+            <label>Major Disease</label>
+            <input type="text" placeholder="If any">
+
+            <label>Genetic Disorder</label>
+            <input type="text" placeholder="If any">
+
+            <label>Blood Group</label>
+            <select>
+                <option>Select blood group</option>
+                <option>A+</option><option>A-</option>
+                <option>B+</option><option>B-</option>
+                <option>O+</option><option>O-</option>
+                <option>AB+</option><option>AB-</option>
+            </select>
+
+            <label>Allergies</label>
+            <input type="text" placeholder="If any">
+
+            <label>Last 1 Year Medical Reports</label>
+            <input type="file">
+
+            <button class="btn" type="submit">Next</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Profile | MediQR</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Poppins', sans-serif;
+            background:#f4f8f9;
+            display:flex;
+            justify-content:center;
+        }
+
+        .container{
+            width:360px;
+            background:#ffffff;
+            padding:20px;
+            margin-top:20px;
+            border-radius:16px;
+            box-shadow:0 8px 20px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .logo{
+            font-size:24px;
+            font-weight:600;
+            color:#2aa6a1;
+            margin-bottom:20px;
+        }
+
+        .qr-box{
+            margin-top:30px;
+        }
+
+        .qr-box img{
+            width:180px;
+            height:180px;
+        }
+
+        .patient-name{
+            margin-top:15px;
+            font-size:18px;
+            font-weight:500;
+            color:#333;
+        }
+
+        .note{
+            margin-top:10px;
+            font-size:12px;
+            color:#777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">MediQR</div>
+
+        <div class="qr-box">
+            <!-- Replace qr.png with generated QR code -->
+            <img src="images/qr.png" alt="Patient QR Code">
+        </div>
+
+        <div class="patient-name">
+            Patient Name
+        </div>
+
+        <div class="note">
+            Scan this QR to access medical details
+        </div>
+    </div>
+
+</body>
+</html>
